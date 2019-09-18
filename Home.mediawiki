@@ -1,1 +1,3 @@
+Notes for developers:
+
 [[Releasing Tesseract|Releasing Tesseract]]
