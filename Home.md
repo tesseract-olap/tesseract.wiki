@@ -1,2 +1,1 @@
-building and releasing tesseract olap:
-[Releasing Tesseract]
+[Releasing Tesseract](Releasing Tesseract)
