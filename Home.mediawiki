@@ -1,1 +1,1 @@
-[[Releasing Tesseract|Releasing Tesseract)]]
+[[Releasing Tesseract|Releasing Tesseract]]
