@@ -1,1 +1,0 @@
-[Releasing Tesseract](Releasing Tesseract)
