@@ -13,4 +13,12 @@ To enable JWT-based security in tesseract here are the steps:
 { sub: "USER_ID", status: "valid", auth_level: k, exp: expiration_time}
 ```
 where `k >=0` and `expiration_time` is the timestamp in the future when the token should expire. For making your own tokens, see https://jwt.io/ . Make sure that auth_level is an integer!
+
+As an example in Node.js you could use:
+
+```javascript
+let token = jwt.sign({sub: "userIdHere", status: 'valid', auth_level: 3}, 'CANON_TESSERACT_JWT_SECRET_GOES_HERE', { expiresIn: '15m' })
+```
+
+
 4. Pass the token along as `x-tesseract-jwt-token` either in URL query parameter or as a header. 
