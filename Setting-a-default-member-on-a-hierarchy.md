@@ -1,1 +1,1 @@
-TODO
+For a given hierarchy you can set `default_member` just as a tesseract core cut e.g. `default_member=Dim1.Dim1.Dim1.X`
